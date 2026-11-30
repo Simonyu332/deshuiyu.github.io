@@ -5,7 +5,7 @@
   {% if entry.journal %}<p class="paper-journal">{{ entry.journal | escape }}</p>{% endif %}
   {% if entry.abstract or entry.summary %}
   <details>
-    <summary>{% if entry.abstract %}Abstract{% else %}Research Summary{% endif %}</summary>
+    <summary>Research Summary</summary>
     <p>{{ entry.abstract | default: entry.summary | escape }}</p>
   </details>
   {% endif %}

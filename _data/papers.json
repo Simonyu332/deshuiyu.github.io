@@ -2,19 +2,11 @@
   "publications": [
     {
       "year": 2026,
-      "title": "Artificial Intelligence and Corporate ESG Performance: Causal Evidence from Machine Learning Methods",
-      "coauthors": "Fuying Wei and Shengyao Wang",
-      "journal": "Journal of Risk and Financial Management",
-      "url": "https://doi.org/10.3390/jrfm19110852",
-      "summary": "The study applies double machine learning to panel data from Chinese listed firms to estimate the effect of AI innovation on corporate ESG performance."
-    },
-    {
-      "year": 2026,
       "title": "Market-Based Short-Rate Uncertainty and Time-Varying Expected Returns",
       "coauthors": "Difang Huang and Ximing Yin",
       "journal": "Journal of Economic Dynamics and Control",
       "url": "https://doi.org/10.1016/j.jedc.2026.105348",
-      "summary": "The cyclical component of short-rate uncertainty helps forecast aggregate stock returns out of sample. The slow-moving trend masks this signal."
+      "summary": "The study separates market-based uncertainty about short-term interest rates into a cyclical component and a slow-moving trend. The cyclical component is the one that forecasts aggregate stock returns. In real-time out-of-sample tests, its predictive R² reaches 14.22% and beats both the historical-average benchmark and a range of standard financial and macroeconomic predictors. The forecasts also improve portfolio decisions for a mean–variance investor. The cyclical measure captures temporary uncertainty shocks related to interest rates, real activity, and investor sentiment."
     },
     {
       "year": 2026,
@@ -30,7 +22,7 @@
       "coauthors": "Ximing Yin and Li Chen",
       "journal": "Journal of Banking & Finance",
       "url": "https://www.sciencedirect.com/science/article/pii/S0378426626000671",
-      "summary": "A time-varying analysis of the pollution premium examines how its behavior changes with risk aversion and macroeconomic uncertainty."
+      "summary": "The paper tracks the risk-adjusted return on a portfolio that buys firms with high toxic emissions intensity and shorts those with low emissions intensity. The authors estimate a factor model with time-varying terms using nonparametric kernel methods. After accounting for common risk factors, the portfolio earns significant abnormal returns before 2005, while the premium largely disappears afterward. Changes in firms’ risk exposures and investor preferences help explain the pattern. Greater risk aversion and macroeconomic uncertainty amplify the variation over time."
     },
     {
       "year": 2026,
@@ -62,7 +54,7 @@
       "coauthors": "Yayi Yan",
       "journal": "Journal of Empirical Finance",
       "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927539825000441",
-      "summary": "The paper models changing predictor dynamics and uses a control function to improve estimation in time-varying predictive regressions."
+      "summary": "The paper develops a system of predictive regressions in which both the predictor’s persistence and its relationship with future returns can change over time. A time-varying autoregression models the predictor, while a control function accounts for correlation between predictor and return shocks. The authors derive inference for the estimators and a test for coefficient instability. In quarterly U.S. data from 1927 to 2018, many standard predictors show unstable forecasting relationships. The dividend–price ratio is the most consistently informative. Where the shocks are correlated, the control function improves estimation, out-of-sample forecasts, and portfolio utility."
     },
     {
       "year": 2025,
@@ -70,7 +62,7 @@
       "coauthors": "Luyang Li and Ximing Yin",
       "journal": "International Review of Financial Analysis",
       "url": "https://www.sciencedirect.com/science/article/pii/S1057521925005526",
-      "summary": "The paper studies how the ability of monetary policy uncertainty to forecast zero-coupon bond returns changes over time."
+      "summary": "The study uses a nonparametric regression with time-varying coefficients to estimate how monetary policy uncertainty forecasts excess returns on zero-coupon bonds from 1985 to 2022. The forecasting relationship is positive and significant for more than three-quarters of the sample, with the strongest effect in 2005. After conditioning on the yield curve, uncertainty retains predictive power during roughly 50% to 80% of the sample, depending on the specification. The results survive adjustments for endogeneity. Bond returns are more responsive to policy uncertainty when economic activity is weak."
     },
     {
       "year": 2024,
@@ -78,7 +70,7 @@
       "coauthors": "Li Chen",
       "journal": "Journal of Empirical Finance",
       "url": "https://doi.org/10.1016/j.jempfin.2024.101485",
-      "summary": "A time-varying model identifies periods when the dividend-price ratio forecasts stock returns and cash flows."
+      "summary": "Using annual U.S. data from 1926 to 2022, the authors estimate a semiparametric present-value model that allows predictability to change over time and across forecast horizons. The dividend–price ratio forecasts stock returns more consistently than dividend growth at both short and long horizons. Dividend smoothing helps explain the weaker dividend-growth signal at low frequencies. The localized variance decomposition supports the present-value relation for most of the sample and attributes most variation in the dividend–price ratio to changes in expected stock returns."
     },
     {
       "year": 2023,
@@ -86,7 +78,7 @@
       "coauthors": "Yayi Yan",
       "journal": "Financial Management",
       "url": "https://doi.org/10.1111/fima.12433",
-      "summary": "A time-varying present-value model examines how stock returns and cash flows move together over time."
+      "summary": "The authors develop a present-value framework that lets the relationships among stock returns, cash flows, and valuation ratios change over time. They use a nonparametric time-varying vector autoregression and construct tests for the model’s implications. The evidence rejects a forecasting system with constant parameters. It also rejects the hypothesis that stock returns and cash flows are jointly unpredictable. The results show why treating predictability as constant can miss changes in the relative roles of expected returns and cash flows."
     },
     {
       "year": 2023,
@@ -94,7 +86,7 @@
       "coauthors": "Difang Huang and Li Chen",
       "journal": "Journal of Empirical Finance",
       "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927539823000221",
-      "summary": "The study separates cyclical and slow-moving components of valuation ratios and evaluates their predictive content for returns and cash flows."
+      "summary": "The authors split financial ratios into a slowly changing local mean and cyclical deviations from that mean. Using dividend–price, earnings–price, and book-to-market ratios, they compare the forecasting performance of each component for stock returns and cash flows. At horizons of one to four years, the cyclical components account for most of the predictive information and improve forecasts relative to the original ratios and the historical average. The slow-moving components contribute little to return forecasts and can obscure the signal in the original ratios."
     },
     {
       "year": 2023,
@@ -102,28 +94,31 @@
       "coauthors": "Difang Huang",
       "journal": "Journal of Empirical Finance",
       "url": "https://www.sciencedirect.com/science/article/pii/S092753982300035X",
-      "summary": "The paper evaluates whether cross-sectional uncertainty predicts U.S. stock market returns in and out of sample."
+      "summary": "The paper tests whether cross-sectional uncertainty forecasts monthly U.S. stock returns. The uncertainty measure produces annualized predictive R² of 11.89% in sample and 6.34% out of sample, exceeding standard predictors. Combining it with another predictor raises out-of-sample R² to as much as 18.08%. The forecasts generate an annual utility gain of more than 400 basis points for a mean–variance investor. A vector autoregression decomposition attributes most of the predictability to news about future cash flows."
     },
     {
       "year": 2023,
       "title": "Nonparametric Modeling for the Time-Varying Persistence of Inflation",
       "coauthors": "Li Chen and Luyang Li",
       "journal": "Economics Letters",
-      "url": "https://doi.org/10.1016/j.econlet.2023.111040"
+      "url": "https://doi.org/10.1016/j.econlet.2023.111040",
+      "summary": "The authors estimate the persistence of U.S. inflation using a nonparametric autoregressive distributed lag model whose coefficients can evolve over time. They fit the coefficients using local linear estimation, allowing persistence to change without imposing a fixed path. The estimates show that inflation persistence fell in the run-up to the 2007–2009 global financial crisis and then rose substantially through 2022."
     },
     {
       "year": 2023,
       "title": "Forecasting Dividend Growth: The Role of Adjusted Earnings Yield",
       "coauthors": "Difang Huang, Li Chen, and Luyang Li",
       "journal": "Economic Modelling",
-      "url": "https://doi.org/10.1016/j.econmod.2022.106188"
+      "url": "https://doi.org/10.1016/j.econmod.2022.106188",
+      "summary": "The paper uses a dividend partial-adjustment model to separate earnings yield into a component associated with dividend smoothing and a residual component. The residual forms the adjusted earnings yield and is tested as a predictor of aggregate dividend growth. It forecasts dividend growth at monthly and annual frequencies across several horizons, and the results hold under different dividend-reinvestment conventions and economic conditions. In out-of-sample tests, the adjusted measure outperforms the historical mean and a range of financial and macroeconomic predictors."
     },
     {
       "year": 2023,
       "title": "Time-Varying Predictability of the Long Horizon Equity Premium Based on Semiparametric Regressions",
       "coauthors": "Li Chen and Luyang Li",
       "journal": "Economics Letters",
-      "url": "https://doi.org/10.1016/j.econlet.2023.111033"
+      "url": "https://doi.org/10.1016/j.econlet.2023.111033",
+      "summary": "The study introduces a semiparametric predictive regression in which long-horizon coefficients change over time. It estimates those coefficients indirectly from short-horizon relationships. The dividend–price ratio forecasts stock returns, dividend growth, or both across the local periods studied. The dividend-growth signal is weaker than the return signal, which suggests that shifts in expected discount rates explain more of the variation in the dividend–price ratio than shifts in expected cash flows."
     }
   ],
   "working": [
