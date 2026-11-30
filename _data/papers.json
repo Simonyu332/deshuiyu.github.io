@@ -2,6 +2,14 @@
   "publications": [
     {
       "year": 2026,
+      "title": "Artificial Intelligence and Corporate ESG Performance: Causal Evidence from Machine Learning Methods",
+      "coauthors": "Fuying Wei and Shengyao Wang",
+      "journal": "Journal of Risk and Financial Management",
+      "url": "https://doi.org/10.3390/jrfm19110852",
+      "summary": "The study applies double machine learning to panel data from Chinese listed firms to estimate the effect of AI innovation on corporate ESG performance."
+    },
+    {
+      "year": 2026,
       "title": "Market-Based Short-Rate Uncertainty and Time-Varying Expected Returns",
       "coauthors": "Difang Huang and Ximing Yin",
       "journal": "Journal of Economic Dynamics and Control",
@@ -95,6 +103,27 @@
       "journal": "Journal of Empirical Finance",
       "url": "https://www.sciencedirect.com/science/article/pii/S092753982300035X",
       "summary": "The paper evaluates whether cross-sectional uncertainty predicts U.S. stock market returns in and out of sample."
+    },
+    {
+      "year": 2023,
+      "title": "Nonparametric Modeling for the Time-Varying Persistence of Inflation",
+      "coauthors": "Li Chen and Luyang Li",
+      "journal": "Economics Letters",
+      "url": "https://doi.org/10.1016/j.econlet.2023.111040"
+    },
+    {
+      "year": 2023,
+      "title": "Forecasting Dividend Growth: The Role of Adjusted Earnings Yield",
+      "coauthors": "Difang Huang, Li Chen, and Luyang Li",
+      "journal": "Economic Modelling",
+      "url": "https://doi.org/10.1016/j.econmod.2022.106188"
+    },
+    {
+      "year": 2023,
+      "title": "Time-Varying Predictability of the Long Horizon Equity Premium Based on Semiparametric Regressions",
+      "coauthors": "Li Chen and Luyang Li",
+      "journal": "Economics Letters",
+      "url": "https://doi.org/10.1016/j.econlet.2023.111033"
     }
   ],
   "working": [
