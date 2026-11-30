@@ -1,3 +1,8 @@
+@font-face {
+  font-family: Academicons;
+  src: url("../fonts/academicons.woff") format("woff");
+  font-display: block;
+}
 :root {
   color-scheme: light;
   --ink: #30343b;
@@ -28,6 +33,10 @@ h1 { font-size: clamp(2.1rem, 4.5vw, 3.3rem); line-height: 1.08; }
 .position { margin: .7rem 0 1rem; color: #424a55; font-size: clamp(.94rem, 2vw, 1.18rem); line-height: 1.75; }
 .profile-links { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; }
 .profile-links a { display: grid; min-width: 2.2rem; min-height: 2.2rem; place-items: center; font-size: 1.9rem; line-height: 1; text-decoration: none; }
+.profile-links .ai { font: 1em/1 Academicons; }
+.ai-google-scholar::before { content: "\e9d4"; }
+.ai-ssrn::before { content: "\e916"; }
+.ai-orcid::before { content: "\e9d9"; }
 .home-section { padding-block: 1.8rem 1.3rem; border-top: 1px solid var(--line); }
 .home-section h2 { margin-bottom: .8rem; font-size: clamp(1.65rem, 3vw, 2.25rem); line-height: 1.15; }
 .interest-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .85rem; margin: 0; padding: 0; list-style: none; }
@@ -52,4 +61,5 @@ h1 { font-size: clamp(2.1rem, 4.5vw, 3.3rem); line-height: 1.08; }
 @media (max-width: 35rem) {
   .hero { grid-template-columns: minmax(5.5rem, 6.75rem) minmax(0, 1fr); align-items: start; gap: .9rem; }
   nav a { font-size: .73rem; }
+  .interest-list { grid-template-columns: 1fr; }
 }
