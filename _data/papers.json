@@ -149,6 +149,42 @@
       "coauthors": "Mingtao Zhou, Luyang Li, and Jiefeng Xiao",
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6735709",
       "abstract": "This paper examines whether oil price uncertainty (OPU) forecasts aggregate stock excess returns. We document a war-dependent predictability pattern. OPU is a powerful predictor for aggregate returns both in- and out-of-sample when market attention to war risks is high, but it shows no predictive power when such attention is low. Using variance decomposition within the present-value framework, we show that OPU’s predictive power operates through both cash flow and discount rate channels, and both channels work in high-war periods only. We further find that OPU is significantly linked to firms’ fundamentals, including dividend growth, dividend payout, and operating earnings growth ratios, and higher-moment risks, including skewness and tail risk, only in high-war periods, which provides additional evidence for the observed war-dependent predictability."
+    },
+    {
+      "title": "The Time-Varying Salience Premium: Is It There?",
+      "coauthors": "Ximing Yin, Luyang Li, and Boyao Wu",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5497418",
+      "summary": "The paper tests whether the abnormal return on a long–short portfolio formed on stock-level salience changes over time. It estimates a conditional factor model with flexible, time-varying alpha. For the equal-weighted portfolio, abnormal returns are significant for most of 1967–2024, and uniform tests reject both a zero and a constant premium. For value-weighted portfolios, the premium is significant only before 1985. A multiperiod salience model helps interpret the pattern, and the empirical analysis relates it to lottery preferences, risk appetite, sentiment, and market conditions."
+    },
+    {
+      "title": "What Drives Variation in the U.S. Debt-to-Output Ratio? A Time-Varying Present-Value Approach",
+      "coauthors": "Li Chen and Boyao Wu",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5160787",
+      "summary": "The study develops a time-varying present-value decomposition that links changes in the U.S. debt-to-output ratio to its forecasts of future Treasury debt returns and fiscal surpluses. Nonparametric estimates reveal changes in the ratio’s level and persistence, as well as instability in its forecasting relationships. Tests reject the hypothesis that returns and surpluses are jointly unpredictable, both locally and globally. Expected future fiscal surpluses account for most of the variation in the debt-to-output ratio, while expected debt returns play a smaller role."
+    },
+    {
+      "title": "Predictive Regressions with Functional Coefficients: A Present-Value Approach",
+      "coauthors": "Weilun Zhou",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5261143",
+      "summary": "The authors develop a present-value model in which a state variable that changes the dynamics of the dividend–price ratio also changes the predictability of stock returns and dividend growth. They estimate a nonparametric functional-coefficient vector autoregression using investor sentiment as the state variable. Local and global tests reject joint unpredictability. Simulation-based tests show that an absence of dividend-growth predictability places stronger restrictions on the hypothesis that returns are unpredictable. The findings hold across alternative valuation ratios and model specifications."
+    },
+    {
+      "title": "Persistent and Transitory Components of Monetary Policy Uncertainty: Implications for Bond Return Prediction",
+      "coauthors": "Ximing Yin",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5137801",
+      "summary": "The authors separate monetary policy uncertainty into a persistent component that reflects slow changes in expectations and a transitory component that captures shorter-lived deviations. The transitory component forecasts excess bond returns in and out of sample across economic conditions and adds information beyond the yield curve and standard predictors. The persistent component also forecasts bond returns on its own, but the level of the yield curve absorbs much of that signal. The results hold for alternative measures of uncertainty and methods of decomposition."
+    },
+    {
+      "title": "Time-Varying Generalized Network Autoregressive Models",
+      "coauthors": "Boyao Wu and Jiti Gao",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5129945",
+      "summary": "This paper develops a dynamic network autoregression for high-dimensional time series. It allows coefficients, network links, and the dependence among shocks across network units to evolve smoothly. The authors use local linear estimation to fit the model and a recursive bootstrap to construct confidence intervals for time-varying coefficients. The framework allows the strength of own-unit and network effects to change over time."
+    },
+    {
+      "title": "Nonparametric Estimation and Testing for Instability of Discount Rate and Cash Flow Channels of Stock Returns",
+      "coauthors": "Xiu Xu, Li Chen, and Luyang Li",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4406826",
+      "summary": "The paper develops nonparametric methods to determine whether predictors forecast equity premia through expected cash flows, discount rates, or both, and whether those channels change over time. The authors apply the methods to predictors including economic uncertainty and investor sentiment. Both channels vary substantially over time, but the cash-flow channel accounts for stronger predictive effects than the discount-rate channel."
     }
   ]
 }

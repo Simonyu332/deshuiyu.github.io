@@ -50,8 +50,9 @@ h1 { font-size: clamp(2.1rem, 4.5vw, 3.3rem); line-height: 1.08; }
 .paper-authors { color: #505a66; font-size: .97rem; font-style: italic; }
 .paper-journal { color: #263f5c; font-size: .96rem; font-weight: 700; }
 .paper-card details { margin-top: .55rem; color: #465164; font-size: .95rem; }
+.paper-card details p { text-align: justify; hyphens: auto; }
 .paper-card summary { width: fit-content; color: var(--blue); cursor: pointer; font-weight: 600; }
-.more-papers, #contact p { margin: .55rem 0 0; }
+#contact p { margin: .55rem 0 0; }
 .site-footer { padding: 1.5rem; border-top: 1px solid var(--line); color: #5c6571; text-align: center; }
 @media (max-width: 50rem) {
   .header-inner, .site-main { width: calc(100% - 2.5rem); }
