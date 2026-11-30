@@ -1,0 +1,46 @@
+---
+layout: page
+---
+<section class="hero" id="about">
+  <img class="portrait" src="{{ '/images/deshui-yu.jpg' | relative_url }}" width="1080" height="1512" alt="Portrait of Deshui Yu" fetchpriority="high">
+  <div>
+    <h1>Deshui Yu</h1>
+    <p class="position"><strong>Associate Professor</strong><br>College of Finance and Statistics<br>Hunan University</p>
+    <div class="profile-links" aria-label="Academic profiles">
+      <a href="{{ site.owner.scholar | escape }}" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
+      <a href="{{ site.owner.ssrn | escape }}" aria-label="SSRN" title="SSRN"><i class="ai ai-ssrn" aria-hidden="true"></i></a>
+      <a href="{{ site.owner.orcid | escape }}" aria-label="ORCID" title="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+<section class="home-section" id="research-interests">
+  <h2>Research Interests</h2>
+  <ul class="interest-list">
+    <li>Financial Econometrics</li>
+    <li>Stock Return Predictability</li>
+    <li>Empirical Asset Pricing</li>
+  </ul>
+</section>
+<section class="home-section" id="publications">
+  <h2>Publications</h2>
+  {% assign years = site.data.papers.publications | group_by: 'year' | sort: 'name' | reverse %}
+  {% for year in years %}
+  <h3 class="publication-year">{{ year.name }}</h3>
+  {% for paper in year.items %}
+  {% include paper-card.html paper=paper %}
+  {% endfor %}
+  {% endfor %}
+  <p class="more-papers"><a href="{{ site.owner.scholar | escape }}">More publications on Google Scholar</a></p>
+</section>
+<section class="home-section" id="working-papers">
+  <h2>Working Papers</h2>
+  {% for paper in site.data.papers.working %}
+  {% include paper-card.html paper=paper %}
+  {% endfor %}
+  <p class="more-papers"><a href="{{ site.owner.ssrn | escape }}">More working papers on SSRN</a></p>
+</section>
+<section class="home-section" id="contact">
+  <h2>Contact</h2>
+  <p>{{ site.owner.email_display | escape }}</p>
+  <p><a href="{{ site.owner.faculty | escape }}">Hunan University faculty profile</a></p>
+</section>

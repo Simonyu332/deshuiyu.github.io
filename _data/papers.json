@@ -1,0 +1,130 @@
+{
+  "publications": [
+    {
+      "year": 2026,
+      "title": "Market-Based Short-Rate Uncertainty and Time-Varying Expected Returns",
+      "coauthors": "Difang Huang and Ximing Yin",
+      "journal": "Journal of Economic Dynamics and Control",
+      "url": "https://doi.org/10.1016/j.jedc.2026.105348",
+      "summary": "The cyclical component of short-rate uncertainty helps forecast aggregate stock returns out of sample. The slow-moving trend masks this signal."
+    },
+    {
+      "year": 2026,
+      "title": "Mean Reversions in the Debt-to-GDP Ratio and Predictability of Treasury Debt Returns and Surpluses",
+      "coauthors": "Mingtao Zhou and Li Chen",
+      "journal": "Financial Management",
+      "url": "https://doi.org/10.1111/fima.70045",
+      "abstract": "The debt-to-GDP (DG) ratio should predict Treasury returns and primary surpluses according to the present-value identity, yet empirical evidence remains elusive. This paper resolves this puzzle by decomposing the DG ratio into a slow mean-reversion component and a local mean-reversion component. We show that the local mean reversion of the DG ratio delivers substantially improved out-of-sample forecasting gains of Treasury debt returns and surpluses, outperforming the original DG ratio, the historical average benchmark, and the adjusted ratios subject to structural breaks. In contrast, the slow mean-reversion component obscures predictive information by incorporating persistent, nonfundamental variation. Our findings are robust to alternative decomposition methods and DG ratio definitions (including nonmarketable debt). We develop a revised fiscal present-value model to rationalize the findings."
+    },
+    {
+      "year": 2026,
+      "title": "The Time-Varying Pollution Premium",
+      "coauthors": "Ximing Yin and Li Chen",
+      "journal": "Journal of Banking & Finance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378426626000671",
+      "summary": "A time-varying analysis of the pollution premium examines how its behavior changes with risk aversion and macroeconomic uncertainty."
+    },
+    {
+      "year": 2026,
+      "title": "Fiscal Uncertainty and Time-Varying Expected Market Returns",
+      "coauthors": "Jiefeng Xiao, Weilun Zhou, and Mingtao Zhou",
+      "journal": "International Review of Financial Analysis",
+      "url": "https://doi.org/10.1016/j.irfa.2026.105310",
+      "abstract": "This study examines the predictive ability of fiscal policy uncertainty (FPU) for stock market excess returns. We show that FPU is a strong positive predictor of returns both in-sample and out-of-sample, outperforming a range of leading financial and macroeconomic predictors as well as alternative uncertainty measures. Its forecasting power is highly asymmetric: it is concentrated almost exclusively in high-FPU periods, while being negligible during low-FPU periods. This asymmetry translates into substantial economic gains for investors, with sizable improvements in certainty-equivalent returns and Sharpe ratios occurring only in high-FPU states. Return decomposition within a present-value framework shows that FPU’s predictive power stems from both cash-flow and discount-rate channels. Further analysis indicates that FPU shocks are closely associated with future economic conditions, shifts in systematic risk, and investor behavior, thereby providing an economic foundation for its predictive power."
+    },
+    {
+      "year": 2026,
+      "title": "Trade Policy Uncertainty and Stock Returns: A Tale of Two Periods",
+      "coauthors": "Jiachen Tang and Mingtao Zhou",
+      "journal": "International Review of Financial Analysis",
+      "url": "https://doi.org/10.1016/j.irfa.2025.104789",
+      "abstract": "This paper presents novel evidence that trade policy uncertainty (TPU) is a statistically and economically significant predictor of U.S. stock market returns in- and out-of-sample, and it provides incremental forecasting power beyond a host of traditional predictors and alternative uncertainty measures. The ability of TPU to predict market returns is contingent on its own state. Higher TPU is followed by higher subsequent returns only when TPU is high. Through a present-value decomposition, we attribute this predictability to TPU’s ability to anticipate future cash flows rather than discount rates. We further identify behavioral effects: higher TPU precedes lower investor sentiment and lower disagreement, and subsequent upward correction following underpricing contributes to higher stock returns. Importantly, both fundamental and behavioral channels operate exclusively during the high-TPU regimes, explaining the observed asymmetric predictability."
+    },
+    {
+      "year": 2025,
+      "title": "Option-Implied Idiosyncratic Skewness and Expected Returns: Mind the Long Run",
+      "coauthors": "Difang Huang and Mingtao Zhou",
+      "journal": "Journal of Empirical Finance",
+      "url": "https://doi.org/10.1016/j.jempfin.2025.101642",
+      "abstract": "This article examines the time-series predictive ability of the monthly option-implied idiosyncratic skewness (Skew) for the aggregate stock market. We find that Skew is a strong predictor of the U.S. equity premium using both in-sample and out-of-sample tests at forecast horizons up to 36 months over the period from January 1996 to December 2021. In comparison, Skew outperforms the previously used financial and macroeconomic variables. Furthermore, combining information in the transitional predictors with Skew can further improve the forecasting performance than using Skew alone. We provide two explanations for the documented predictability. First, Skew exhibits strong procyclical behavior and consistently declines ahead of economic downturns. Second, Skew acts as a forward-looking signal of investor sentiment and disagreement—positive shocks to Skew significantly increase both future investor sentiment and disagreement, with effects that persist over several horizons."
+    },
+    {
+      "year": 2025,
+      "title": "A System of Time-Varying Models for Predictive Regressions",
+      "coauthors": "Yayi Yan",
+      "journal": "Journal of Empirical Finance",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927539825000441",
+      "summary": "The paper models changing predictor dynamics and uses a control function to improve estimation in time-varying predictive regressions."
+    },
+    {
+      "year": 2025,
+      "title": "On the Time-Varying Relation Between Monetary Policy Uncertainty and Bond Risk Premia",
+      "coauthors": "Luyang Li and Ximing Yin",
+      "journal": "International Review of Financial Analysis",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1057521925005526",
+      "summary": "The paper studies how the ability of monetary policy uncertainty to forecast zero-coupon bond returns changes over time."
+    },
+    {
+      "year": 2024,
+      "title": "Local Predictability of Stock Returns and Cash Flows",
+      "coauthors": "Li Chen",
+      "journal": "Journal of Empirical Finance",
+      "url": "https://doi.org/10.1016/j.jempfin.2024.101485",
+      "summary": "A time-varying model identifies periods when the dividend-price ratio forecasts stock returns and cash flows."
+    },
+    {
+      "year": 2023,
+      "title": "Joint Dynamics of Stock Returns and Cash Flows: A Time-Varying Present-Value Framework",
+      "coauthors": "Yayi Yan",
+      "journal": "Financial Management",
+      "url": "https://doi.org/10.1111/fima.12433",
+      "summary": "A time-varying present-value model examines how stock returns and cash flows move together over time."
+    },
+    {
+      "year": 2023,
+      "title": "Stock Return Predictability and Cyclical Movements in Valuation Ratios",
+      "coauthors": "Difang Huang and Li Chen",
+      "journal": "Journal of Empirical Finance",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0927539823000221",
+      "summary": "The study separates cyclical and slow-moving components of valuation ratios and evaluates their predictive content for returns and cash flows."
+    },
+    {
+      "year": 2023,
+      "title": "Cross-Sectional Uncertainty and Expected Stock Returns",
+      "coauthors": "Difang Huang",
+      "journal": "Journal of Empirical Finance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S092753982300035X",
+      "summary": "The paper evaluates whether cross-sectional uncertainty predicts U.S. stock market returns in and out of sample."
+    }
+  ],
+  "working": [
+    {
+      "title": "Cyclical Valuation Uncertainty",
+      "coauthors": "Mingtao Zhou and Li Chen"
+    },
+    {
+      "title": "Climate Attention and Treasury Bond Risk Premia",
+      "coauthors": "Mingtao Zhou, Jiachen Tang, and Luyang Li",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7465783",
+      "abstract": "We examine whether public attention to global warming predicts U.S. Treasury bond excess returns. Using worldwide Google Trends data from 2004 to 2024, we construct a monthly global warming attention index (GWA). We show that GWA is a powerful predictor of Treasury bond risk premia both in-sample and out-of-sample, even after controlling for the yield curve, established bond return predictors, and a broad set of uncertainty measures. GWA-based forecasts also generate sizable utility gains for a mean-variance investor in asset allocation. Higher GWA appears to signal a weaker economic outlook and greater perceived risk, leading investors to expect lower policy rates and triggering a flight-to-safety response. These responses are directly reflected through downward revisions in expected future short rates."
+    },
+    {
+      "title": "War Risk and Time-Varying Return Predictability of the Dividend-Price Ratio",
+      "coauthors": "Mingtao Zhou and Jiefeng Xiao",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6980878",
+      "abstract": "This paper documents novel evidence that the ability of the dividend-price ratio (DP) to predict market excess returns is contingent on the level of war. We find that DP predicts future returns primarily in high-war periods, whereas this ratio holds no predictive power in low-war periods. This pattern holds across short and long horizons, survives both in-sample and out-of-sample tests, is supported by both statistical and economic metrics, and extends to other standard valuation ratios. To rationalize these findings, we develop a war-dependent present-value framework that links war regimes to DP persistence and return predictability via a mispricing correction channel. Our model shows that in high-war periods, mispricing corrects rapidly, and DP becomes less persistent and exhibits strong predictive power for stock returns. In low-war periods, mispricing persists and DP becomes more persistent, and its predictive power is substantially weaker."
+    },
+    {
+      "title": "Fluctuations in Government Debt and Realized Stock Return Volatility",
+      "coauthors": "Mingtao Zhou, Yuezhang Jiang, and Ziyu Xing",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6799818",
+      "abstract": "This paper uses a flexible nonparametric one-sided kernel method to identify the permanent and transitory components of the government debt-to-output (DO) ratio, and investigates their implications for realized stock return volatility prediction. We find that the transitory component predicts market return volatility with both statistical and economic significance, across various forecast horizons, and both in-sample and out-of-sample. In stark contrast, the permanent component displays virtually no association with return volatility. We document that the DO ratio is strongly associated with economic fundamentals, like growth in GDP, investment or industrial production, consistent with the widely accepted business-cycle channel that drives time variation in expected return volatility. More importantly, the success of the channel is primarily attributable to the transitory component of the DO ratio, while the permanent component plays only a minor role."
+    },
+    {
+      "title": "War Discourse and Equity Return Predictability of Oil Price Uncertainty",
+      "coauthors": "Mingtao Zhou, Luyang Li, and Jiefeng Xiao",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6735709",
+      "abstract": "This paper examines whether oil price uncertainty (OPU) forecasts aggregate stock excess returns. We document a war-dependent predictability pattern. OPU is a powerful predictor for aggregate returns both in- and out-of-sample when market attention to war risks is high, but it shows no predictive power when such attention is low. Using variance decomposition within the present-value framework, we show that OPU’s predictive power operates through both cash flow and discount rate channels, and both channels work in high-war periods only. We further find that OPU is significantly linked to firms’ fundamentals, including dividend growth, dividend payout, and operating earnings growth ratios, and higher-moment risks, including skewness and tail risk, only in high-war periods, which provides additional evidence for the observed war-dependent predictability."
+    }
+  ]
+}

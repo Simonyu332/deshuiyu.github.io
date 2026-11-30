@@ -1,0 +1,12 @@
+{% assign entry = include.paper %}
+<article class="paper-card">
+  <h3>{% if entry.url %}<a href="{{ entry.url | escape }}">{{ entry.title | escape }}</a>{% else %}{{ entry.title | escape }}{% endif %}</h3>
+  <p class="paper-authors">with {{ entry.coauthors | escape }}</p>
+  {% if entry.journal %}<p class="paper-journal">{{ entry.journal | escape }}</p>{% endif %}
+  {% if entry.abstract or entry.summary %}
+  <details>
+    <summary>{% if entry.abstract %}Abstract{% else %}Research Summary{% endif %}</summary>
+    <p>{{ entry.abstract | default: entry.summary | escape }}</p>
+  </details>
+  {% endif %}
+</article>
