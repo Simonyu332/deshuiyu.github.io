@@ -15,6 +15,7 @@ AUTHOR = "deshui yu"
 CROSSREF = "https://api.crossref.org/works"
 SSRN_PROFILE = "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4529614"
 EXCLUDED_DOIS = {"10.3390/jrfm19110852"}
+KNOWN_JOURNAL_VERSIONS = {"10.2139/ssrn.3818009": "10.1016/j.jempfin.2025.101622"}
 NETWORK_ERRORS = (HTTPError, URLError, TimeoutError, ValueError, OSError)
 
 
@@ -158,6 +159,7 @@ def find_updates(current, records, orcid):
         if record.get("type") != "journal-article" or doi in published_dois or normalized in published_titles:
             continue
         preprints = related_dois(record, "has-preprint")
+        preprints.update(preprint for preprint, journal in KNOWN_JOURNAL_VERSIONS.items() if journal == doi)
         preprints.update(
             preprint for preprint in working_dois
             if doi in related_dois(records.get(preprint, {}), "is-preprint-of")
@@ -171,7 +173,7 @@ def find_updates(current, records, orcid):
             continue
         if doi in working_dois | matched_preprints or normalized in seen | journal_titles:
             continue
-        if related_dois(record, "is-preprint-of"):
+        if doi in KNOWN_JOURNAL_VERSIONS or related_dois(record, "is-preprint-of"):
             continue
         added["Working Papers"].append((title, doi, record))
         seen.add(normalized)
